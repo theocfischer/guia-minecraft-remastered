@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta
+      content="Extras do Guia Minecraft Remastered, um projeto web estático de fã feito com HTML, CSS e JavaScript."
+      name="description"
+    />
+    <title>Extras - Guia Minecraft</title>
+    <link href="../assets/favicon.png" rel="icon" type="image/png" />
+    <link href="../css/style.css" rel="stylesheet" />
+  </head>
+  <body data-base="..">
+    <div aria-hidden="true" class="page-loader">
+      <div class="loader-cube"></div>
+      <div class="loader-text">Abrindo o portal...</div>
+    </div>
+    <header class="topbar">
+      <div class="container nav">
+        <a aria-label="Voltar para o início" class="brand" href="../index.html">
+          <span aria-hidden="true" class="brand-mark"> </span>
+          <span>
+            <span class="brand-title"> Guia Minecraft </span>
+            <small> Remastered </small>
+          </span>
+        </a>
+        <button
+          aria-controls="site-nav"
+          aria-expanded="false"
+          class="menu-toggle"
+          type="button"
+        >
+          Menu
+        </button>
+        <nav aria-label="Navegação principal" class="nav-group" id="site-nav">
+          <a class="nav-link" href="../index.html#tutorial"> Tutorial </a>
+          <a class="nav-link" href="exploracao.html"> Exploração </a>
+          <a class="nav-link" href="criaturas.html"> Criaturas </a>
+          <a class="nav-link" href="construcao.html"> Construção </a>
+          <a class="nav-link" href="inventario.html"> Inventário </a>
+          <span class="nav-divider"> </span>
+          <a class="nav-link active" href="extras.html"> Extras </a>
+          <a class="nav-link" href="sobre.html"> Sobre </a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <div class="breadcrumb">
+            <a href="../index.html"> Início </a>
+            <span> / </span>
+            <span> Extras </span>
+          </div>
+          <span class="eyebrow"> Mods, shaders e add-ons </span>
+          <h1>Extras</h1>
+          <p class="lead">
+            Conteúdo extra organizado com imagens locais, explicações curtas e
+            links externos separados nos botões.
+          </p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container">
+          <div class="grid cols-3" id="extras-grid"></div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <strong> Guia Minecraft Remastered </strong>
+          <p>
+            Projeto de fã desenvolvido por Theo Fischer. Remasterização de um
+            site criado no 1º ano do IFRS, preservando a ideia original dos
+            blocos, hovers e navegação visual, agora com organização de
+            portfólio.
+          </p>
+          <p class="small">
+            Projeto não oficial, sem afiliação com Mojang ou Microsoft.
+            Minecraft e seus elementos pertencem aos seus respectivos
+            proprietários.
+          </p>
+        </div>
+        <div>
+          <strong> Links </strong>
+          <br />
+          <a
+            href="https://github.com/theocfischer"
+            rel="noopener"
+            target="_blank"
+          >
+            GitHub
+          </a>
+          ·
+          <a
+            href="https://www.linkedin.com/in/theo-fischer-8094682b7/"
+            rel="noopener"
+            target="_blank"
+          >
+            LinkedIn
+          </a>
+          ·
+          <a href="sobre.html"> Sobre o projeto </a>
+        </div>
+      </div>
+    </footer>
+    <div
+      aria-hidden="true"
+      aria-labelledby="modal-title"
+      aria-modal="true"
+      class="modal"
+      hidden=""
+      id="detail-modal"
+      role="dialog"
+    >
+      <div class="modal-box">
+        <button
+          aria-label="Fechar janela de detalhes"
+          class="close-modal"
+          data-close-modal=""
+          type="button"
+        >
+          ×
+        </button>
+        <div class="modal-grid">
+          <div class="modal-media">
+            <img alt="Imagem do conteúdo selecionado" id="modal-main-img" />
+            <div class="carousel-controls" hidden="">
+              <button
+                aria-label="Variação anterior"
+                class="circle-btn"
+                id="modal-prev"
+                type="button"
+              >
+                ‹
+              </button>
+              <div aria-hidden="true" class="dots" id="modal-dots"></div>
+              <button
+                aria-label="Próxima variação"
+                class="circle-btn"
+                id="modal-next"
+                type="button"
+              >
+                ›
+              </button>
+            </div>
+          </div>
+          <div class="modal-copy">
+            <span class="tag" id="modal-tag"> Guia </span>
+            <h2 id="modal-title">Detalhe</h2>
+            <div id="modal-content"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="../js/utils.js"></script>
+    <script src="../js/data.js"></script>
+    <script src="../js/app.js"></script>
+  </body>
+</html>

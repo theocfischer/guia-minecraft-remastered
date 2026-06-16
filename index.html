@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta
+      content="Guia visual não oficial de Minecraft, remasterizado com HTML, CSS e JavaScript."
+      name="description"
+    />
+    <meta content="Guia Minecraft Remastered" property="og:title" />
+    <meta
+      content="Projeto web interativo com inventário, criaturas, exploração, construção e extras."
+      property="og:description"
+    />
+    <meta content="website" property="og:type" />
+    <meta
+      content="assets/backgrounds/card_inventario.png"
+      property="og:image"
+    />
+    <title>Guia Minecraft Remastered</title>
+    <link href="assets/favicon.png" rel="icon" type="image/png" />
+    <link href="css/style.css" rel="stylesheet" />
+  </head>
+  <body data-base=".">
+    <div aria-hidden="true" class="page-loader">
+      <div class="loader-cube"></div>
+      <div class="loader-text">Abrindo o portal...</div>
+    </div>
+    <header class="topbar">
+      <div class="container nav">
+        <a aria-label="Voltar para o início" class="brand" href="index.html">
+          <span aria-hidden="true" class="brand-mark"> </span>
+          <span>
+            <span class="brand-title"> Guia Minecraft </span>
+            <small> Remastered </small>
+          </span>
+        </a>
+        <button
+          aria-controls="site-nav"
+          aria-expanded="false"
+          class="menu-toggle"
+          type="button"
+        >
+          Menu
+        </button>
+        <nav aria-label="Navegação principal" class="nav-group" id="site-nav">
+          <a class="nav-link active" href="#tutorial"> Tutorial </a>
+          <a class="nav-link" href="./pages/exploracao.html"> Exploração </a>
+          <a class="nav-link" href="./pages/criaturas.html"> Criaturas </a>
+          <a class="nav-link" href="./pages/construcao.html"> Construção </a>
+          <a class="nav-link" href="./pages/inventario.html"> Inventário </a>
+          <span class="nav-divider"> </span>
+          <a class="nav-link" href="./pages/extras.html"> Extras </a>
+          <a class="nav-link" href="./pages/sobre.html"> Sobre </a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="hero" data-hero-img="assets/backgrounds/fundo.webp">
+        <div class="container hero-grid">
+          <div class="reveal visible">
+            <span class="eyebrow"> Remaster de um projeto clássico </span>
+            <h1>Guia de sobrevivência do Minecraft</h1>
+            <p class="lead">
+              Uma versão nova do meu primeiro site do IFRS: visual de Minecraft,
+              blocos com hover, páginas separadas, inventário clicável, mobs,
+              exploração, construção e extras.
+            </p>
+            <div class="hero-actions">
+              <a class="btn primary" href="pages/inventario.html">
+                Abrir inventário
+              </a>
+              <a class="btn" href="pages/criaturas.html"> Ver criaturas </a>
+              <a class="btn" href="pages/extras.html"> Mods e shaders </a>
+            </div>
+          </div>
+          <aside class="hero-card reveal visible">
+            <img
+              alt="Paisagem de Minecraft com blocos e vegetação"
+              decoding="async"
+              loading="eager"
+              src="assets/backgrounds/mine.jpg"
+            />
+            <div class="hero-card-body">
+              <span class="tag"> Mapa rápido </span>
+              <h3>Do primeiro bloco ao End</h3>
+              <p>
+                Um guia visual para navegar por começo de mundo, exploração,
+                aldeões, mobs, itens, construção e conteúdo extra.
+              </p>
+              <div class="stat-row">
+                <div class="stat">
+                  <strong> 5 </strong>
+                  <span> áreas </span>
+                </div>
+                <div class="stat">
+                  <strong> 45+ </strong>
+                  <span> itens </span>
+                </div>
+                <div class="stat">
+                  <strong> 15+ </strong>
+                  <span> mobs </span>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+      <section class="section" id="tutorial">
+        <div class="container">
+          <div class="section-head reveal">
+            <div>
+              <span class="eyebrow"> Guia principal </span>
+              <h2>Escolha uma trilha</h2>
+            </div>
+            <p>
+              Essa parte mantém a alma do projeto antigo: cartões visuais,
+              sombras fortes, hover com troca de imagem e navegação simples.
+            </p>
+          </div>
+          <div class="grid cols-3 nav-tile-grid">
+            <a class="card block-card soul-card reveal" href="#rota">
+              <div class="block-card-content">
+                <span class="tag"> Começo </span>
+                <h3>Tutorial básico</h3>
+                <p>Prioridades dos primeiros dias.</p>
+              </div>
+            </a>
+            <a
+              class="card block-card soul-card reveal"
+              href="pages/exploracao.html"
+            >
+              <div class="block-card-content">
+                <span class="tag"> Mapa </span>
+                <h3>Exploração</h3>
+                <p>Biomas, vilas, Nether e End.</p>
+              </div>
+            </a>
+            <a
+              class="card block-card soul-card reveal"
+              href="pages/construcao.html"
+            >
+              <div class="block-card-content">
+                <span class="tag"> Base </span>
+                <h3>Construção</h3>
+                <p>Base, estética e estruturas.</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+      <section class="section alt" id="rota">
+        <div class="container split compact-split">
+          <div class="panel reveal">
+            <span class="eyebrow"> Rota inicial </span>
+            <h2>Sobreviva sem se perder</h2>
+            <div class="timeline">
+              <div class="step">
+                <span class="step-number"> 1 </span>
+                <div>
+                  <strong> Madeira, bancada e ferramentas </strong>
+                  <p>O começo gira em torno de madeira, pedra e comida.</p>
+                </div>
+              </div>
+              <div class="step">
+                <span class="step-number"> 2 </span>
+                <div>
+                  <strong> Carvão, tocha e abrigo </strong>
+                  <p>
+                    Luz e proteção valem mais que correr atrás de diamante cedo
+                    demais.
+                  </p>
+                </div>
+              </div>
+              <div class="step">
+                <span class="step-number"> 3 </span>
+                <div>
+                  <strong> Ferro, escudo e balde </strong>
+                  <p>Esses três itens mudam completamente sua segurança.</p>
+                </div>
+              </div>
+              <div class="step">
+                <span class="step-number"> 4 </span>
+                <div>
+                  <strong> Vilas, Nether e End </strong>
+                  <p>Depois da base, vem exploração organizada e progressão.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="panel reveal tip-panel">
+            <span class="eyebrow"> Dica rápida </span>
+            <h2>Pequenas coisas salvam mundos</h2>
+            <div class="tip-box compact">
+              <p id="tip-text">
+                Escudo cedo no jogo muda tudo contra esqueletos e creepers.
+              </p>
+              <button class="btn" id="random-tip" type="button">
+                Nova dica
+              </button>
+            </div>
+            <div class="mini-tip-grid">
+              <span> Não cave reto pra baixo. </span>
+              <span> Marque coordenadas. </span>
+              <span> Leve blocos baratos. </span>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container">
+          <div class="section-head reveal">
+            <div>
+              <span class="eyebrow"> Biblioteca </span>
+              <h2>Interativos</h2>
+            </div>
+            <p>
+              Inventário, criaturas e extras têm busca, filtros, modais,
+              receitas, variações e detalhes.
+            </p>
+          </div>
+          <div class="grid cols-3">
+            <a
+              class="card block-card library-card reveal"
+              href="pages/inventario.html"
+            >
+              <div class="block-card-content">
+                <span class="tag"> Itens </span>
+                <h3>Inventário</h3>
+                <p>Ferramentas, receitas, variantes e dicas.</p>
+              </div>
+            </a>
+            <a
+              class="card block-card library-card reveal"
+              href="pages/criaturas.html"
+            >
+              <div class="block-card-content">
+                <span class="tag"> Bestiário </span>
+                <h3>Criaturas</h3>
+                <p>Aldeões, profissões, illagers e mobs.</p>
+              </div>
+            </a>
+            <a
+              class="card block-card library-card reveal"
+              href="pages/extras.html"
+            >
+              <div class="block-card-content">
+                <span class="tag"> Extra </span>
+                <h3>Mods e shaders</h3>
+                <p>Conteúdo adicional com links e explicações.</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <strong> Guia Minecraft Remastered </strong>
+          <p>
+            Projeto de fã desenvolvido por Theo Fischer. Remasterização de um
+            site criado no 1º ano do IFRS, preservando a ideia original dos
+            blocos, hovers e navegação visual, agora com organização de
+            portfólio.
+          </p>
+          <p class="small">
+            Projeto não oficial, sem afiliação com Mojang ou Microsoft.
+            Minecraft e seus elementos pertencem aos seus respectivos
+            proprietários.
+          </p>
+        </div>
+        <div>
+          <strong> Links </strong>
+          <br />
+          <a
+            href="https://github.com/theocfischer"
+            rel="noopener"
+            target="_blank"
+          >
+            GitHub
+          </a>
+          ·
+          <a
+            href="https://www.linkedin.com/in/theo-fischer-8094682b7/"
+            rel="noopener"
+            target="_blank"
+          >
+            LinkedIn
+          </a>
+          ·
+          <a href="./pages/sobre.html"> Sobre o projeto </a>
+        </div>
+      </div>
+    </footer>
+    <div
+      aria-hidden="true"
+      aria-labelledby="modal-title"
+      aria-modal="true"
+      class="modal"
+      hidden=""
+      id="detail-modal"
+      role="dialog"
+    >
+      <div class="modal-box">
+        <button
+          aria-label="Fechar janela de detalhes"
+          class="close-modal"
+          data-close-modal=""
+          type="button"
+        >
+          ×
+        </button>
+        <div class="modal-grid">
+          <div class="modal-media">
+            <img alt="Imagem do conteúdo selecionado" id="modal-main-img" />
+            <div class="carousel-controls" hidden="">
+              <button
+                aria-label="Variação anterior"
+                class="circle-btn"
+                id="modal-prev"
+                type="button"
+              >
+                ‹
+              </button>
+              <div aria-hidden="true" class="dots" id="modal-dots"></div>
+              <button
+                aria-label="Próxima variação"
+                class="circle-btn"
+                id="modal-next"
+                type="button"
+              >
+                ›
+              </button>
+            </div>
+          </div>
+          <div class="modal-copy">
+            <span class="tag" id="modal-tag"> Guia </span>
+            <h2 id="modal-title">Detalhe</h2>
+            <div id="modal-content"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="js/utils.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+    <style>
+  html,
+  body {
+    background: #020402;
+  }
+</style>
+  </body>
+</html>
